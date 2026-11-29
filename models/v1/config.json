@@ -1,0 +1,87 @@
+{
+ "model_version": "v1.0.0-2026-11-23",
+ "frozen_at": "2026-11-22T18:24:57.402955+00:00",
+ "name": "Ensemble Negative Binomial + Random Forest F (trung bình điểm; KDB = hợp hai khoảng)",
+ "status": "thử nghiệm – ứng viên hậu nghiệm, cần kiểm định tiến cứu (FINAL_MODEL_SELECTION.md)",
+ "target": "weekly_cases_raw",
+ "seed": 20260613,
+ "min_train_rows": 60,
+ "lag_select_end": "2022-12-31",
+ "nb": {
+  "features_config": "GLM",
+  "family": "nb2",
+  "estimator": "Poisson-IRLS init -> Newton MLE với kiểm tra hội tụ (models.CountGLM)"
+ },
+ "rf_params": {
+  "n_estimators": 200,
+  "max_depth": null,
+  "min_samples_leaf": 5,
+  "max_features": 0.33
+ },
+ "rf_backtest_name": "rf_F_p3",
+ "rf_features_config": "F (B + khí tượng POWER, 2 lag/biến chọn trên ≤ 2022)",
+ "fallback": "negbin (khi khí tượng POWER thiếu bất kỳ tuần nào trong 21 tuần đến t)",
+ "conformal_window": 104,
+ "conformal_min_n": 20,
+ "rf_residual_files": {
+  "1": {
+   "file": "residuals_rf_F_h1.csv",
+   "n": 179,
+   "sha256": "a379ee960aedba9d"
+  },
+  "2": {
+   "file": "residuals_rf_F_h2.csv",
+   "n": 178,
+   "sha256": "a54dadbe9dcb52ef"
+  },
+  "3": {
+   "file": "residuals_rf_F_h3.csv",
+   "n": 176,
+   "sha256": "df8d3dfe3d9f8383"
+  },
+  "4": {
+   "file": "residuals_rf_F_h4.csv",
+   "n": 176,
+   "sha256": "727f0a7939672201"
+  },
+  "5": {
+   "file": "residuals_rf_F_h5.csv",
+   "n": 174,
+   "sha256": "223b200476ffb85d"
+  },
+  "6": {
+   "file": "residuals_rf_F_h6.csv",
+   "n": 173,
+   "sha256": "277d1a444bdd5e1b"
+  },
+  "7": {
+   "file": "residuals_rf_F_h7.csv",
+   "n": 172,
+   "sha256": "22f7f5038a1bc7ba"
+  },
+  "8": {
+   "file": "residuals_rf_F_h8.csv",
+   "n": 172,
+   "sha256": "ab442c319537ab22"
+  }
+ },
+ "horizon_validation": {
+  "1": "validated",
+  "2": "validated",
+  "3": "validated",
+  "4": "validated",
+  "5": "validated",
+  "6": "validated",
+  "7": "validated",
+  "8": "validated"
+ },
+ "validation_rule": "validated = MAE ensemble < naive trên dev 2023–24 VÀ test 2025, và coverage 80% test trong [0,70; 0,95]; đây là kiểm định HỒI CỨU trên dữ liệu đã hoàn thiện",
+ "medium_term_note": "h ≥ 5: chỉ theo dõi xu hướng mùa; không dự báo được biên độ đỉnh dịch",
+ "weather_source": "NASA POWER daily (MERRA-2), tọa độ trọng tâm phường",
+ "changelog": [
+  {
+   "version": "v1.0.0-2026-11-23",
+   "reason": "Đóng băng sau kiểm toán (INDEPENDENT_MODEL_AUDIT) và kiểm định 8 horizon (HORIZON_1_TO_8_VALIDATION)"
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "source": "NASA POWER Daily API (MERRA-2 / native resolution)",
+ "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+ "params": {
+  "base_url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "community": "AG",
+  "parameters": [
+   "T2M",
+   "T2M_MAX",
+   "T2M_MIN",
+   "RH2M",
+   "PRECTOTCORR",
+   "WS2M",
+   "T2MDEW",
+   "ALLSKY_SFC_SW_DWN"
+  ]
+ },
+ "location": {
+  "name": "Phường Trảng Dài (mới), tỉnh Đồng Nai",
+  "latitude": 11.00288,
+  "longitude": 106.88292,
+  "coordinate_source": "OSM relation 8392665 qua Nominatim, truy cập 2026-11-22; centroid tính trong data/external/osm_boundaries_trangdai.geojson",
+  "wikipedia_old_ward_centroid": [
+   10.98694,
+   106.8675
+  ]
+ },
+ "retrieved_utc": "2026-11-22T16:33:16.669447+00:00",
+ "n_rows": 2518,
+ "n_fill_values_replaced": 28,
+ "date_min": "2020-01-01",
+ "date_max": "2026-11-22",
+ "per_year": [
+  {
+   "year": 2020,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20200101",
+    "end": "20201231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2021,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20210101",
+    "end": "20211231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2022,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20220101",
+    "end": "20221231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2023,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20230101",
+    "end": "20231231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2024,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20240101",
+    "end": "20241231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2025,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "SYN1DEG",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20250101",
+    "end": "20251231"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  },
+  {
+   "year": 2026,
+   "header": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+     "version": "v2.10.5",
+     "name": "POWER Daily API"
+    },
+    "sources": [
+     "MERRA2",
+     "GEOSIT",
+     "SYN1DEG",
+     "FLASHFLUX",
+     "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20260101",
+    "end": "20261122"
+   },
+   "messages": [],
+   "units": {
+    "T2M": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+     "units": "C",
+     "longname": "Temperature at 2 Meters Minimum"
+    },
+    "RH2M": {
+     "units": "%",
+     "longname": "Relative Humidity at 2 Meters"
+    },
+    "PRECTOTCORR": {
+     "units": "mm/day",
+     "longname": "Precipitation Corrected"
+    },
+    "WS2M": {
+     "units": "m/s",
+     "longname": "Wind Speed at 2 Meters"
+    },
+    "T2MDEW": {
+     "units": "C",
+     "longname": "Dew/Frost Point at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+     "units": "MJ/m^2/day",
+     "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+   }
+  }
+ ]
+}

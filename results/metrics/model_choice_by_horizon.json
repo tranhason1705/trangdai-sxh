@@ -1,0 +1,122 @@
+{
+ "1": {
+  "exp": "main",
+  "model": "ma2",
+  "label": "ma2",
+  "dev_MAE": 2.0048076923076925,
+  "test_MAE": 5.086538461538462,
+  "naive_test_MAE": 5.326923076923077,
+  "dev_ranking_top5": [
+   {
+    "model_label": "ma2",
+    "MAE": 2.005
+   },
+   {
+    "model_label": "sarimax_wx",
+    "MAE": 2.011
+   },
+   {
+    "model_label": "rf_F(tuned)",
+    "MAE": 2.012
+   },
+   {
+    "model_label": "sarima_fourier",
+    "MAE": 2.016
+   },
+   {
+    "model_label": "ma4",
+    "MAE": 2.019
+   }
+  ]
+ },
+ "2": {
+  "exp": "main",
+  "model": "sarima_fourier",
+  "label": "sarima_fourier",
+  "dev_MAE": 2.0700114870795705,
+  "test_MAE": 5.562933259866213,
+  "naive_test_MAE": 6.230769230769231,
+  "dev_ranking_top5": [
+   {
+    "model_label": "sarima_fourier",
+    "MAE": 2.07
+   },
+   {
+    "model_label": "sarimax_wx",
+    "MAE": 2.072
+   },
+   {
+    "model_label": "negbin_wx",
+    "MAE": 2.092
+   },
+   {
+    "model_label": "ma2",
+    "MAE": 2.117
+   },
+   {
+    "model_label": "negbin",
+    "MAE": 2.172
+   }
+  ]
+ },
+ "4": {
+  "exp": "main",
+  "model": "negbin_wx",
+  "label": "negbin_wx",
+  "dev_MAE": 2.3087036601147846,
+  "test_MAE": 6.716325729403874,
+  "naive_test_MAE": 8.038461538461538,
+  "dev_ranking_top5": [
+   {
+    "model_label": "negbin_wx",
+    "MAE": 2.309
+   },
+   {
+    "model_label": "rf_F(tuned)",
+    "MAE": 2.451
+   },
+   {
+    "model_label": "sarimax_wx",
+    "MAE": 2.457
+   },
+   {
+    "model_label": "xgb_F(tuned)",
+    "MAE": 2.468
+   },
+   {
+    "model_label": "sarima_fourier",
+    "MAE": 2.471
+   }
+  ]
+ },
+ "8": {
+  "exp": "tune",
+  "model": "rf_F_p3",
+  "label": "rf_F(tuned)",
+  "dev_MAE": 3.1169636204849738,
+  "test_MAE": 9.930911265639336,
+  "naive_test_MAE": 13.942307692307692,
+  "dev_ranking_top5": [
+   {
+    "model_label": "rf_F(tuned)",
+    "MAE": 3.117
+   },
+   {
+    "model_label": "sarima_fourier",
+    "MAE": 3.171
+   },
+   {
+    "model_label": "sarimax_wx",
+    "MAE": 3.189
+   },
+   {
+    "model_label": "negbin_wx",
+    "MAE": 3.27
+   },
+   {
+    "model_label": "rf_B(tuned)",
+    "MAE": 3.38
+   }
+  ]
+ }
+}

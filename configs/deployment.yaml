@@ -1,0 +1,14 @@
+# Cấu hình V1 (xem reports/FINAL_MODEL_SELECTION.md). Nhãn hợp lệ: naive, ma2, ma4, seasonal_mean, negbin, negbin_wx, poisson,
+# sarima_fourier, rf_B(tuned), rf_F(tuned), xgb_B(tuned), xgb_F(tuned), lgbm_B(tuned), lgbm_F(tuned), ens_nb_rfF
+# Mặc định V1: ensemble NB + RF F cho mọi horizon (ứng viên cần kiểm định prospective); phương án giao thức ghi ở protocol_by_horizon.
+models_by_horizon:
+  1: ens_nb_rfF
+  2: ens_nb_rfF
+  4: ens_nb_rfF
+  8: ens_nb_rfF
+protocol_by_horizon:   # lựa chọn thuần theo dev 2023–2024 (không dùng trong forecast.py, để tham chiếu)
+  1: ma2
+  2: sarima_fourier
+  4: negbin_wx
+  8: rf_F(tuned)
+fallback_without_weather: negbin

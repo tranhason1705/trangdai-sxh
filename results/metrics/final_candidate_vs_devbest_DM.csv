@@ -1,0 +1,17 @@
+h,window,dev_best,candidate,MAE_best,MAE_cand,rel_%,DM_p
+1,dev,ma2,ens_nb_rfF,2.005,2.034,1.5,0.727
+1,test,ma2,ens_nb_rfF,5.087,4.416,-13.2,0.029
+1,dev,ma2,negbin,2.005,2.103,4.9,0.256
+1,test,ma2,negbin,5.087,4.499,-11.6,0.043
+2,dev,sarima_fourier,ens_nb_rfF,2.07,2.117,2.3,0.509
+2,test,sarima_fourier,ens_nb_rfF,5.563,4.706,-15.4,0.15
+2,dev,sarima_fourier,negbin,2.07,2.172,5.0,0.249
+2,test,sarima_fourier,negbin,5.563,4.687,-15.7,0.062
+4,dev,negbin_wx,ens_nb_rfF,2.309,2.432,5.3,0.35
+4,test,negbin_wx,ens_nb_rfF,6.716,5.523,-17.8,0.334
+4,dev,negbin_wx,negbin,2.309,2.631,13.9,0.057
+4,test,negbin_wx,negbin,6.716,5.667,-15.6,0.271
+8,dev,rf_F_p3,ens_nb_rfF,3.117,3.24,3.9,0.689
+8,test,rf_F_p3,ens_nb_rfF,9.931,8.278,-16.6,0.032
+8,dev,rf_F_p3,negbin,3.117,4.012,28.7,0.072
+8,test,rf_F_p3,negbin,9.931,7.394,-25.5,0.08

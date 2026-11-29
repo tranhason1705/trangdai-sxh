@@ -1,0 +1,61 @@
+{
+ "model": "negbin_wx",
+ "h": 6,
+ "config": "GLM_WX",
+ "target": "weekly_cases_raw",
+ "trained_utc": "2026-11-22T17:46:19.747601+00:00",
+ "issue_week": "2026-06-01",
+ "train_rows": 323,
+ "train_target_min": "2020-03-30",
+ "train_target_max": "2026-06-01",
+ "features": [
+  "cases_log_lag_1",
+  "cases_log_lag_2",
+  "cases_log_ma4",
+  "cases_log_ma8",
+  "cases_logratio_ma4",
+  "season_sin1_tgt",
+  "season_cos1_tgt",
+  "season_sin2_tgt",
+  "season_cos2_tgt",
+  "wx_temp_tmean_L0",
+  "wx_rain_rain_L1",
+  "wx_rh_rh_L0"
+ ],
+ "selected_weather_lags": {
+  "tmean": [
+   0,
+   1
+  ],
+  "tmax": [
+   0,
+   1
+  ],
+  "tmin": [
+   6,
+   7
+  ],
+  "dtr": [
+   0,
+   1
+  ],
+  "rh": [
+   0,
+   1
+  ],
+  "rain": [
+   1,
+   2
+  ],
+  "rain_days": [
+   0,
+   1
+  ],
+  "heavy_rain_days": [
+   0,
+   1
+  ]
+ },
+ "version": "0.1.0",
+ "data_cutoff": "2026-06-13"
+}

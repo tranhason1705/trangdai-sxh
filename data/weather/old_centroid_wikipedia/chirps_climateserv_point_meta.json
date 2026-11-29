@@ -1,0 +1,27 @@
+{
+ "source": "CHIRPS v2.0 daily (UCSB CHC) qua ClimateSERV API (NASA SERVIR), datatype=0, operation=avg",
+ "url": "https://climateserv.servirglobal.net/api/",
+ "geometry": "point",
+ "geometry_json": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {},
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      106.8675,
+      10.98694
+     ]
+    }
+   }
+  ]
+ },
+ "retrieved_utc": "2026-11-22T16:23:38.035287+00:00",
+ "n_rows": 2465,
+ "date_min": "2020-01-01",
+ "date_max": "2026-09-30",
+ "n_missing": 0,
+ "note": "CHIRPS v3.0 có trên data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/ nhưng chỉ ở dạng GeoTIFF toàn cầu; chưa tải trong nghiên cứu này."
+}

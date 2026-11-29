@@ -1,0 +1,25 @@
+# --- Dữ liệu ca bệnh thật và CSDL vận hành: KHÔNG đưa lên kho mã ---
+data/raw/
+data/app/
+data/processed/
+ADMIN_FIRST_PASSWORD.txt
+*.sqlite-wal
+*.sqlite-shm
+data/demo/backups/
+
+# --- Sản phẩm trung gian / gói bàn giao (phân phối riêng) ---
+models/*.pkl
+handover/
+logs/
+results/forecasts/
+results/screenshots/
+results/samples/
+results/dashboard.html
+
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/

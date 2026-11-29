@@ -1,0 +1,38 @@
+# Cấu hình chung – trangdai_dengue_forecasting
+seed: 20260613
+location:
+  name: "Phường Trảng Dài (mới), tỉnh Đồng Nai"
+  # Trọng tâm diện tích của đa giác ranh giới OSM relation 8392665 "Phường Trảng Dài" (diện tích ~37,29 km2,
+  # khớp tổng P. Trảng Dài cũ 14,46 + X. Thiện Tân cũ 22,83 km2 theo dự thảo đề án sắp xếp ĐVHC Đồng Nai 4/2025).
+  # Dữ liệu khí tượng ban đầu đã tải tại trọng tâm phường cũ theo Wikipedia (10.98694, 106.86750); xem WEATHER_DATA_REPORT.md.
+  latitude: 11.00288
+  longitude: 106.88292
+  coordinate_source: "OSM relation 8392665 qua Nominatim, truy cập 2026-11-22; centroid tính trong data/external/osm_boundaries_trangdai.geojson"
+  wikipedia_old_ward_centroid: [10.98694, 106.86750]
+weather:
+  start: "2020-01-01"
+  end: "2026-11-22"
+  nasa_power:
+    base_url: "https://power.larc.nasa.gov/api/temporal/daily/point"
+    community: "AG"
+    parameters: [T2M, T2M_MAX, T2M_MIN, RH2M, PRECTOTCORR, WS2M, T2MDEW, ALLSKY_SFC_SW_DWN]
+  open_meteo:
+    base_url: "https://archive-api.open-meteo.com/v1/archive"
+    # era5 (0.25°, đủ biến gồm mưa) và era5_land (0.1°, không có mưa qua Open-Meteo) – tải cả hai để đối chiếu
+    models: [era5, era5_land]
+    daily: [temperature_2m_mean, temperature_2m_max, temperature_2m_min, relative_humidity_2m_mean, precipitation_sum, rain_sum, wind_speed_10m_mean, et0_fao_evapotranspiration]
+  rain_day_threshold_mm: 1.0      # WMO: ngày mưa ≥ 1 mm
+  heavy_rain_threshold_mm: 20.0   # ngưỡng mưa vừa/to của Tổng cục KTTV VN (16–50 mm/24h là mưa vừa; dùng 20 mm làm ngưỡng gọn)
+cases:
+  data_cutoff: "2026-06-13"
+  target_default: weekly_cases_raw
+forecast:
+  horizons: [1, 2, 4, 8]
+  case_lags: 12
+  weather_lags_candidates: [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12]
+  fourier_K: 2
+backtest:
+  initial_train_end: "2022-12-31"   # 2020–2022 huấn luyện ban đầu
+  dev_end: "2024-12-31"             # 2023–2024 kiểm định phát triển
+  test_end: "2025-12-31"            # 2025 giữ riêng để đánh giá cuối
+  step_weeks: 1

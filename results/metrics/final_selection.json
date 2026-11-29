@@ -1,0 +1,74 @@
+{
+ "1": {
+  "selected_by_dev": "ma2",
+  "dev_MAE": 2.005,
+  "test_MAE": 5.087,
+  "test_RMSE": 6.391,
+  "test_WAPE": 0.254,
+  "test_bias": -0.144,
+  "test_impr_vs_naive_%": -4.5,
+  "test_ci90_%": [
+   -14.6,
+   6.4
+  ],
+  "test_DM_p_vs_naive": 0.501,
+  "test_cov80": 0.9038461538461539,
+  "test_cov95": 1.0,
+  "post_hoc_best_on_test (ứng viên cần kiểm định độc lập)": "ens_nb_rfF",
+  "post_hoc_test_MAE": 4.416
+ },
+ "2": {
+  "selected_by_dev": "sarima_fourier",
+  "dev_MAE": 2.07,
+  "test_MAE": 5.563,
+  "test_RMSE": 7.637,
+  "test_WAPE": 0.278,
+  "test_bias": -2.737,
+  "test_impr_vs_naive_%": -10.7,
+  "test_ci90_%": [
+   -27.8,
+   12.2
+  ],
+  "test_DM_p_vs_naive": 0.266,
+  "test_cov80": 0.9423076923076923,
+  "test_cov95": 1.0,
+  "post_hoc_best_on_test (ứng viên cần kiểm định độc lập)": "xgb_F_p4",
+  "post_hoc_test_MAE": 4.483
+ },
+ "4": {
+  "selected_by_dev": "negbin_wx",
+  "dev_MAE": 2.309,
+  "test_MAE": 6.716,
+  "test_RMSE": 9.807,
+  "test_WAPE": 0.335,
+  "test_bias": -3.873,
+  "test_impr_vs_naive_%": -16.4,
+  "test_ci90_%": [
+   -39.7,
+   6.6
+  ],
+  "test_DM_p_vs_naive": 0.387,
+  "test_cov80": 0.7692307692307693,
+  "test_cov95": 0.8846153846153846,
+  "post_hoc_best_on_test (ứng viên cần kiểm định độc lập)": "ens_nb_rfF",
+  "post_hoc_test_MAE": 5.523
+ },
+ "8": {
+  "selected_by_dev": "rf_F_p3",
+  "dev_MAE": 3.117,
+  "test_MAE": 9.931,
+  "test_RMSE": 15.53,
+  "test_WAPE": 0.496,
+  "test_bias": -9.094,
+  "test_impr_vs_naive_%": -28.8,
+  "test_ci90_%": [
+   -53.2,
+   2.9
+  ],
+  "test_DM_p_vs_naive": 0.171,
+  "test_cov80": 0.6923076923076923,
+  "test_cov95": 0.8461538461538461,
+  "post_hoc_best_on_test (ứng viên cần kiểm định độc lập)": "negbin",
+  "post_hoc_test_MAE": 7.394
+ }
+}

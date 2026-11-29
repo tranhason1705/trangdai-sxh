@@ -1,0 +1,45 @@
+{
+ "source": "ECMWF ERA5 reanalysis (Copernicus C3S) truy xuất qua Open-Meteo Historical Weather API",
+ "url": "https://archive-api.open-meteo.com/v1/archive",
+ "params": {
+  "latitude": 11.00288,
+  "longitude": 106.88292,
+  "start_date": "2020-01-01",
+  "end_date": "2026-11-22",
+  "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,precipitation_sum,rain_sum,wind_speed_10m_mean,et0_fao_evapotranspiration",
+  "timezone": "Asia/Bangkok",
+  "models": "era5"
+ },
+ "grid_point_returned": {
+  "lat": 11.0,
+  "lon": 107.0,
+  "elevation": 58.0
+ },
+ "units": {
+  "time": "iso8601",
+  "temperature_2m_mean": "°C",
+  "temperature_2m_max": "°C",
+  "temperature_2m_min": "°C",
+  "relative_humidity_2m_mean": "%",
+  "precipitation_sum": "mm",
+  "rain_sum": "mm",
+  "wind_speed_10m_mean": "km/h",
+  "et0_fao_evapotranspiration": "mm"
+ },
+ "retrieved_utc": "2026-11-22T16:33:17.841592+00:00",
+ "n_rows": 2518,
+ "date_min": "2020-01-01",
+ "date_max": "2026-11-22",
+ "n_missing_by_var": {
+  "date": 0,
+  "temperature_2m_mean": 6,
+  "temperature_2m_max": 6,
+  "temperature_2m_min": 6,
+  "relative_humidity_2m_mean": 6,
+  "precipitation_sum": 6,
+  "rain_sum": 6,
+  "wind_speed_10m_mean": 6,
+  "et0_fao_evapotranspiration": 6
+ },
+ "note": "Không tải trực tiếp từ CDS (không có tài khoản CDS trong môi trường này). Open-Meteo phục vụ ERA5 0.25° và ERA5-Land 0.1°; ERA5-Land qua Open-Meteo không có biến mưa."
+}

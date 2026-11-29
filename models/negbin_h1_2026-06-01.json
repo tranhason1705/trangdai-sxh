@@ -1,0 +1,25 @@
+{
+ "model": "negbin",
+ "h": 1,
+ "config": "GLM",
+ "target": "weekly_cases_raw",
+ "trained_utc": "2026-11-22T17:46:57.520122+00:00",
+ "issue_week": "2026-06-01",
+ "train_rows": 328,
+ "train_target_min": "2020-02-24",
+ "train_target_max": "2026-06-01",
+ "features": [
+  "cases_log_lag_1",
+  "cases_log_lag_2",
+  "cases_log_ma4",
+  "cases_log_ma8",
+  "cases_logratio_ma4",
+  "season_sin1_tgt",
+  "season_cos1_tgt",
+  "season_sin2_tgt",
+  "season_cos2_tgt"
+ ],
+ "selected_weather_lags": {},
+ "version": "0.1.0",
+ "data_cutoff": "2026-06-13"
+}

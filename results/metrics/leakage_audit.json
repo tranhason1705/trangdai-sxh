@@ -1,0 +1,1752 @@
+{
+ "test2_feature_invariance_max_abs_diff": {
+  "1": 0.0,
+  "4": 0.0,
+  "8": 0.0
+ },
+ "test1_truncation": {
+  "naive_h1": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.0,
+    "pred_truncated": 1.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 13.0,
+    "pred_truncated": 13.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 44.0,
+    "pred_truncated": 44.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 57.0,
+    "pred_truncated": 57.0,
+    "abs_diff": 0.0
+   }
+  ],
+  "naive_h4": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.0,
+    "pred_truncated": 1.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 13.0,
+    "pred_truncated": 13.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 44.0,
+    "pred_truncated": 44.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 57.0,
+    "pred_truncated": 57.0,
+    "abs_diff": 0.0
+   }
+  ],
+  "naive_h8": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.0,
+    "pred_truncated": 1.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 13.0,
+    "pred_truncated": 13.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 44.0,
+    "pred_truncated": 44.0,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 57.0,
+    "pred_truncated": 57.0,
+    "abs_diff": 0.0
+   }
+  ],
+  "negbin_h1": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.6857,
+    "pred_truncated": 1.6857,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 16.9183,
+    "pred_truncated": 16.9183,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 47.026,
+    "pred_truncated": 47.026,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 51.4737,
+    "pred_truncated": 51.4737,
+    "abs_diff": 0.0
+   }
+  ],
+  "negbin_h4": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 3.1568,
+    "pred_truncated": 3.1568,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 17.7369,
+    "pred_truncated": 17.7369,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 48.0531,
+    "pred_truncated": 48.0531,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 41.4062,
+    "pred_truncated": 41.4062,
+    "abs_diff": 0.0
+   }
+  ],
+  "negbin_h8": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 8.1578,
+    "pred_truncated": 8.1578,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 15.1352,
+    "pred_truncated": 15.1352,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 31.8973,
+    "pred_truncated": 31.8973,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 27.2195,
+    "pred_truncated": 27.2195,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_B_h1": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.3472,
+    "pred_truncated": 1.3472,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 15.3046,
+    "pred_truncated": 15.3046,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 61.9721,
+    "pred_truncated": 61.9721,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 48.2212,
+    "pred_truncated": 48.2212,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_B_h4": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.0097,
+    "pred_truncated": 2.0097,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 17.4245,
+    "pred_truncated": 17.4245,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 55.9654,
+    "pred_truncated": 55.9654,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 49.3836,
+    "pred_truncated": 49.3836,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_B_h8": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.3524,
+    "pred_truncated": 2.3524,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 14.3939,
+    "pred_truncated": 14.3939,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 41.5447,
+    "pred_truncated": 41.5447,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 33.1744,
+    "pred_truncated": 33.1744,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_F_h1": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 1.3853,
+    "pred_truncated": 1.3853,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 17.3249,
+    "pred_truncated": 17.3249,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 64.7597,
+    "pred_truncated": 64.7597,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 43.9544,
+    "pred_truncated": 43.9544,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_F_h4": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.1734,
+    "pred_truncated": 2.1734,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 17.6946,
+    "pred_truncated": 17.6946,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 58.2598,
+    "pred_truncated": 58.2598,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 40.885,
+    "pred_truncated": 40.885,
+    "abs_diff": 0.0
+   }
+  ],
+  "lgbm_F_h8": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.8305,
+    "pred_truncated": 2.8305,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 20.5744,
+    "pred_truncated": 20.5744,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 49.5816,
+    "pred_truncated": 49.5816,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 29.5086,
+    "pred_truncated": 29.5086,
+    "abs_diff": 0.0
+   }
+  ],
+  "rf_F_h1": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 0.8408,
+    "pred_truncated": 0.8408,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 13.8731,
+    "pred_truncated": 13.8731,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 50.1445,
+    "pred_truncated": 50.1445,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 45.3188,
+    "pred_truncated": 45.3188,
+    "abs_diff": 0.0
+   }
+  ],
+  "rf_F_h4": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.1412,
+    "pred_truncated": 2.1412,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 12.3708,
+    "pred_truncated": 12.3708,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 60.633,
+    "pred_truncated": 60.633,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 34.6014,
+    "pred_truncated": 34.6014,
+    "abs_diff": 0.0
+   }
+  ],
+  "rf_F_h8": [
+   {
+    "t": "2023-06-05",
+    "pred_full": 2.6666,
+    "pred_truncated": 2.6666,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2024-10-07",
+    "pred_full": 14.5712,
+    "pred_truncated": 14.5712,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-07-14",
+    "pred_full": 34.9687,
+    "pred_truncated": 34.9687,
+    "abs_diff": 0.0
+   },
+   {
+    "t": "2025-08-18",
+    "pred_full": 22.5999,
+    "pred_truncated": 22.5999,
+    "abs_diff": 0.0
+   }
+  ]
+ },
+ "test1_max_abs_diff_overall": 0.0,
+ "test3_forecast_files_checked": 336,
+ "test3_violations": [
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_A__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_A__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_A__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_A__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_C__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_C__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_C__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_C__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_D__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_D__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_D__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_D__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_E__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_E__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_E__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_E__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F_all__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F_all__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F_all__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__lgbm_F_all__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_A__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_A__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_A__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_A__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_C__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_C__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_C__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_C__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_D__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_D__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_D__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_D__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_E__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_E__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_E__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_E__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F_all__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F_all__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F_all__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__rf_F_all__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_A__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_A__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_A__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_A__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_C__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_C__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_C__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_C__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_D__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_D__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_D__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_D__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_E__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_E__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_E__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_E__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F_all__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F_all__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F_all__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ablation__xgb_F_all__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ensemble__ens_nb_rfF__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ensemble__ens_nb_rfF__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ensemble__ens_nb_rfF__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\ensemble__ens_nb_rfF__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma4__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma4__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma4__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma4__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma8__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma8__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma8__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__ma8__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__naive__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__naive__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__naive__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__naive__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin_wx__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin_wx__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin_wx__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__negbin_wx__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__poisson__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__poisson__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__poisson__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__poisson__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h1.csv",
+   "n_train vượt số nhãn đã quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h2.csv",
+   "n_train vượt số nhãn đã quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h4.csv",
+   "n_train vượt số nhãn đã quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h8.csv",
+   "n_train vượt số nhãn đã quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarima_fourier__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__sarimax_wx__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_mean__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_mean__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_mean__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_mean__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_naive__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_naive__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_naive__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\main__seasonal_naive__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__lgbm_O_oracle__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__lgbm_O_oracle__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__lgbm_O_oracle__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__lgbm_O_oracle__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__xgb_O_oracle__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__xgb_O_oracle__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__xgb_O_oracle__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\oracle__xgb_O_oracle__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_naive__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_naive__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_naive__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_naive__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_negbin__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_negbin__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_negbin__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__dedup_negbin__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__lagsel_top1_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__lagsel_top1_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__lagsel_top1_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__lagsel_top1_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__no2022_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_negbin__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_negbin__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_negbin__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__nocovid_negbin__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_chirps_lgbm_D__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_chirps_lgbm_D__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_chirps_lgbm_D__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_chirps_lgbm_D__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_negbin_wx__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_negbin_wx__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_negbin_wx__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__src_era5_negbin_wx__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_B__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_B__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_B__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_B__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_F__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_F__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_F__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\sensitivity__win3y_lgbm_F__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__lgbm_B_recursive__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__lgbm_B_recursive__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__lgbm_B_recursive__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__lgbm_B_recursive__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__rf_multioutput__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__rf_multioutput__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__rf_multioutput__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\strategy__rf_multioutput__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p4__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p4__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p4__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p4__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p5__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p5__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p5__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_B_p5__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p4__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p4__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p4__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p4__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p5__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p5__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p5__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__lgbm_F_p5__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_B_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__rf_F_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p4__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p4__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p4__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p4__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p5__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p5__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p5__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_B_p5__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p0__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p0__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p0__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p0__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p1__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p1__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p1__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p1__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p2__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p2__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p2__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p2__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p3__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p3__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p3__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p3__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p4__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p4__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p4__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p4__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p5__h1.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p5__h2.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p5__h4.csv",
+   "y_true cho tuần chưa quan sát"
+  ],
+  [
+   "E:\\New folder\\trangdai_dengue_forecasting\\results\\forecasts\\tune__xgb_F_p5__h8.csv",
+   "y_true cho tuần chưa quan sát"
+  ]
+ ],
+ "test4_lag_selection_invariant_to_post2022": true
+}
