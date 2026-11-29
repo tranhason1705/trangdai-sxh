@@ -28,6 +28,14 @@ Kiểm thử: `python -m pytest tests -q` (33 test; test cần dữ liệu thậ
 
 Hướng dẫn: `reports/CDC_V1_DEPLOYMENT_GUIDE.md` (cài đặt), `reports/CDC_V1_USER_GUIDE.md` (sử dụng, mục 4b = mô phỏng). Kết luận GO/NO-GO theo mức sử dụng: `reports/GO_NO_GO_DECISION.md` – phần mềm ở mức **thử nghiệm, chưa dùng ra quyết định**.
 
+## Trang demo tĩnh (GitHub Pages)
+
+Thư mục `docs/` là một trang web tĩnh tự chứa (HTML + Plotly, không cần máy chủ) hiển thị kết quả đã tính sẵn từ CSDL demo: tổng quan dự báo, **mô phỏng vận hành phát lại từng tuần** (◀ ▶, tự chạy), so sánh kịch bản, kết quả nghiên cứu thật và GO/NO-GO. Mở trực tiếp `docs/index.html` cũng chạy được (không cần Internet).
+
+Bật link công khai: GitHub → *Settings* → *Pages* → *Build and deployment* → Source **Deploy from a branch**, Branch **main**, Folder **/docs** → Save. Sau 1–2 phút link có dạng `https://<tài-khoản>.github.io/<tên-repo>/`.
+
+Sinh lại trang sau khi CSDL demo thay đổi: `python tools/export_static_demo.py` (ghi `docs/data.js`).
+
 ## Cấu trúc
 
 ```
@@ -61,6 +69,8 @@ tests/test_simulation.py     kiểm thử mô phỏng vận hành hồi cứu / 
 app/                         phần mềm V1: db, auth, data_import, weather_service, forecast_service, alerts, evaluation, simulation, reports_export, cli, ui
 models/v1/                   cấu hình mô hình V1 đóng băng + sai số conformal
 tools/screenshot_ui.py       chụp giao diện (Playwright)
+tools/export_static_demo.py  xuất CSDL demo -> docs/data.js cho trang demo tĩnh
+docs/                        trang demo tĩnh GitHub Pages (index.html, data.js, plotly.min.js)
 results/screenshots/, results/samples/   minh chứng giao diện và file xuất
 results/{metrics,forecasts,figures}/, results/dashboard.html
 reports/                     DATA_AUDIT, WEATHER_DATA_REPORT, EXPERIMENT_PROTOCOL, FORECASTING_RESULTS (có đính chính), MODEL_RECOMMENDATION (có đính chính), SCIENTIFIC_REPORT (có đính chính), REPRODUCIBILITY, RESEARCH_REPORT, DATA_DICTIONARY,

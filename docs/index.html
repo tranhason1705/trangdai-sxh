@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo SXHD Trảng Dài</title>
+<meta name="description" content="Trang demo tĩnh của phần mềm hỗ trợ giám sát, dự báo và mô phỏng vận hành cảnh báo sốt xuất huyết Dengue, phường Trảng Dài, Đồng Nai (dữ liệu giả lập).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231f6f8b'/%3E%3Cpath d='M8 20 L13 12 L18 18 L24 9' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="plotly.min.js" charset="utf-8"></script>
+<style>
+:root{--c1:#1f6f8b;--c1s:#e8f1f5;--ink:#1f2d35;--mut:#5c6b73;--line:#dde5ea;--bg:#f5f8fa;--card:#fff;--ok:#2e7d32;--warn:#b26a00;--danger:#c62828;--band80:rgba(31,111,139,.30);--band95:rgba(31,111,139,.12)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+header{background:var(--c1);color:#fff;padding:14px 16px}
+header .wrap{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between}
+header h1{font-size:1.25rem;margin:0}
+header .sub{opacity:.9;font-size:.9rem}
+.banner{background:#fff6e0;border-bottom:1px solid #f0d9a0;color:#7a5200;padding:8px 16px;font-size:.92rem}
+.banner .wrap{max-width:1280px;margin:0 auto}
+nav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .wrap{max-width:1280px;margin:0 auto;display:flex;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 16px;font:inherit;font-weight:600;color:var(--mut);cursor:pointer;white-space:nowrap}
+nav button.active{color:var(--c1);border-bottom-color:var(--c1)}
+main{max-width:1280px;margin:0 auto;padding:16px}
+section.tab{display:none}section.tab.active{display:block}
+h2{font-size:1.3rem;margin:6px 0 10px}h3{font-size:1.05rem;margin:18px 0 8px}
+.note{background:var(--c1s);border-left:4px solid var(--c1);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:.93rem}
+.trial{background:#fff3cd;border-left:4px solid var(--warn);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:.93rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-height:92px}
+.kpi .t{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}.kpi .v{font-size:1.7rem;font-weight:700;line-height:1.2;margin:4px 0}.kpi .s{font-size:.85rem;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.chart{width:100%;min-height:420px}
+.js-plotly-plot,.plot-container{width:100%!important}
+@media(max-width:600px){.chart{min-height:360px}main{padding:10px}.kpi .v{font-size:1.4rem}}
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}th{background:#eef3f6;text-align:center;font-weight:600}td:first-child,th:first-child{text-align:left}
+.tbl{overflow-x:auto;border-radius:8px;border:1px solid var(--line)}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:.85rem}
+.b-ok{background:#e6f4ea;color:var(--ok)}.b-warn{background:#fff3cd;color:var(--warn)}.b-danger{background:#fdecea;color:var(--danger)}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.ctrl input[type=range]{flex:1;min-width:200px;accent-color:var(--c1)}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 14px;font:inherit;cursor:pointer;color:var(--ink)}
+.btn.primary{background:var(--c1);color:#fff;border-color:var(--c1)}.btn:disabled{opacity:.5;cursor:default}
+select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);max-width:100%}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--danger);font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.go .card{margin:0}.go .lvl{font-weight:700}.go .d{font-size:1.2rem;font-weight:800}
+footer{color:var(--mut);font-size:.85rem;text-align:center;padding:20px 16px 30px}
+ul{padding-left:20px}li{margin:3px 0}
+code{background:#eef3f6;padding:1px 5px;border-radius:4px;font-size:.9em}
+.warnlist{font-size:.9rem;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1>🦟 Phần mềm hỗ trợ giám sát &amp; dự báo sốt xuất huyết – phường Trảng Dài</h1>
+  <div class="sub" id="hdr-sub">Trang demo tĩnh · phiên bản thử nghiệm</div></div>
+  <div class="sub">Dùng nội bộ · không tự động ra quyết định can thiệp</div>
+</div></header>
+<div class="banner"><div class="wrap">🧪 <b>BẢN DEMO</b> – mọi số liệu trên trang này là <b>dữ liệu giả lập</b> (sinh ngẫu nhiên), không phải ca bệnh thật. Kết quả nghiên cứu trên dữ liệu thật nằm ở tab “Kết quả nghiên cứu”. Trang chỉ hiển thị kết quả đã tính sẵn; phần mềm đầy đủ (nhập liệu, phát dự báo, chạy mô phỏng mới, phân quyền) chạy trên máy chủ nội bộ.</div></div>
+<nav><div class="wrap">
+  <button data-tab="tong-quan" class="active">📊 Tổng quan &amp; dự báo</button>
+  <button data-tab="mo-phong">🧪 Mô phỏng vận hành</button>
+  <button data-tab="so-sanh">⚖️ So sánh kịch bản</button>
+  <button data-tab="nghien-cuu">📚 Kết quả nghiên cứu</button>
+  <button data-tab="gioi-thieu">ℹ️ Về phần mềm</button>
+</div></nav>
+<main>
+
+<section class="tab active" id="tong-quan">
+  <h2>Tổng quan &amp; dự báo 8 tuần</h2>
+  <div class="kpis" id="kpi-main"></div>
+  <h3>52 tuần gần nhất và dự báo 8 tuần</h3><div class="card"><div id="chart-main" class="chart"></div></div>
+  <div class="grid2">
+    <div><h3>Bảng dự báo theo tuần</h3><div class="tbl"><table id="tbl-main"></table></div></div>
+    <div><h3>Tín hiệu nguy cơ (chế độ thử nghiệm)</h3><div id="alerts-main"></div>
+      <h3>Ghi chú của lượt phát</h3><ul class="warnlist" id="warn-main"></ul></div>
+  </div>
+</section>
+
+<section class="tab" id="mo-phong">
+  <h2>Mô phỏng vận hành hồi cứu – phát lại từng tuần</h2>
+  <div class="note">Phần mềm <b>quay ngược thời gian</b> về một mốc, chỉ nhìn dữ liệu đến mốc đó, phát dự báo 8 tuần như một buổi sáng thứ Hai thật, rồi tiến từng tuần. Cuối cùng nạp số ca đã hoàn thiện để tự chấm sai số. Kịch bản trễ báo cáo S1–S3 là <b>giả định</b> (chưa có ngày báo cáo thật). Hình thoi <span class="ok">xanh</span>/<span class="bad">đỏ</span> = số thực tế nằm trong/ngoài khoảng dự báo 80 %.</div>
+  <div class="ctrl"><label for="sel-sim"><b>Mô phỏng</b></label><select id="sel-sim"></select></div>
+  <div class="ctrl">
+    <button class="btn" id="btn-prev" title="Lùi một tuần">◀</button>
+    <input type="range" id="rng-sim" min="0" max="0" value="0" aria-label="Tuần phát">
+    <button class="btn" id="btn-next" title="Tiến một tuần">▶</button>
+    <button class="btn primary" id="btn-play">▶ Tự chạy</button>
+  </div>
+  <div class="kpis" id="kpi-sim"></div>
+  <div class="card"><div id="chart-sim" class="chart"></div></div>
+  <div class="grid2">
+    <div><h3>8 tuần dự báo của lượt này</h3><div class="tbl"><table id="tbl-sim"></table></div></div>
+    <div><h3>Tín hiệu phần mềm đã phát tại mốc này</h3><div id="alerts-sim"></div><h3>Ghi chú</h3><ul class="warnlist" id="warn-sim"></ul></div>
+  </div>
+  <h3>Tổng kết cả mô phỏng (<span id="sim-n"></span> lượt phát)</h3>
+  <div class="grid2">
+    <div class="tbl"><table id="tbl-sim-metrics"></table></div>
+    <div class="card" style="margin:0"><div id="chart-sim-metrics" style="min-height:300px"></div></div>
+  </div>
+</section>
+
+<section class="tab" id="so-sanh">
+  <h2>So sánh kịch bản trễ báo cáo</h2>
+  <div class="tbl"><table id="tbl-cmp"></table></div>
+  <h3>MAE theo thời hạn của từng kịch bản (dữ liệu giả lập)</h3><div class="card"><div id="chart-cmp" style="min-height:340px"></div></div>
+  <div class="note">Đọc bảng: cùng một giai đoạn, so S1–S3 với S0 cho biết sai số tăng thêm bao nhiêu khi tuần cuối chưa nhập đủ ca → luận cứ cho yêu cầu <b>ghi ngày báo cáo</b> và chốt số liệu trước khi phát dự báo. Số âm ở cột “vs Naive” = mô hình tốt hơn Naive (dự báo bằng tuần gần nhất).</div>
+</section>
+
+<section class="tab" id="nghien-cuu">
+  <h2>Kết quả nghiên cứu trên dữ liệu thật (tổng hợp tuần, đã ẩn danh)</h2>
+  <div class="note">Kiểm định hồi cứu <b>rolling-origin</b> 2020–06/2026 (337 tuần ISO, 3.475 ca), 179 mốc phát, 8 thời hạn; kiểm tra trên năm dịch 2025, phát triển trên 2023–2024. Dữ liệu đã hoàn thiện, không có trễ báo cáo thật.</div>
+  <div class="ctrl"><label for="sel-win"><b>Cửa sổ</b></label><select id="sel-win"><option value="test">Test 2025 (năm dịch)</option><option value="dev">Dev 2023–2024 (năm lặng)</option></select></div>
+  <div class="grid2">
+    <div><h3>MAE (ca/tuần) theo mô hình và thời hạn</h3><div class="tbl"><table id="tbl-res"></table></div></div>
+    <div class="card" style="margin:0"><div id="chart-res" style="min-height:360px"></div></div>
+  </div>
+  <h3>Mô hình V1 (ensemble NB + RF) so với Naive</h3>
+  <div class="tbl"><table id="tbl-res-ens"></table></div>
+  <h3>Kết luận GO / NO-GO theo mức sử dụng</h3>
+  <div class="go">
+    <div class="card"><div class="lvl">Mức 1 – Tiếp tục nghiên cứu</div><div class="d ok">GO</div><div>Pipeline tái lập được, không rò rỉ, 332 file dự báo làm chuẩn so sánh.</div></div>
+    <div class="card"><div class="lvl">Mức 2 – Phần mềm thử nghiệm</div><div class="d ok">GO, có điều kiện</div><div>Đã xây dựng V1: nhập liệu có kiểm tra, lịch sử dự báo bất biến, hiển thị bất định, dự phòng không khí tượng.</div></div>
+    <div class="card"><div class="lvl">Mức 3 – Chạy thử (shadow mode)</div><div class="d ok">GO, có điều kiện</div><div>≥ 26 tuần dự báo tiến cứu, qua ít nhất một mùa dịch; kết quả chỉ ghi nhận, không kích hoạt hành động.</div></div>
+    <div class="card"><div class="lvl">Mức 4 – Hỗ trợ quyết định thực</div><div class="d bad">NO-GO (hiện tại)</div><div>Mới một mùa dịch ngoài mẫu; ensemble chọn hậu nghiệm; chưa đo được trễ báo cáo; h = 8 không cảnh báo được đỉnh dịch.</div></div>
+  </div>
+</section>
+
+<section class="tab" id="gioi-thieu">
+  <h2>Về phần mềm</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:0">Chức năng bản đầy đủ (Streamlit, chạy nội bộ)</h3><ul>
+      <li>📊 Tổng quan: KPI tuần, dự báo 8 tuần kèm khoảng dự báo 80/95 %, mức nguy cơ, xuất Excel/PDF.</li>
+      <li>📥 Nhập liệu: tải file ca bệnh/tuần, kiểm tra lỗi, phiên bản dữ liệu bất biến, cập nhật khí tượng NASA POWER.</li>
+      <li>📈 Đánh giá: tự đối chiếu dự báo đã phát với thực tế (MAE, bias, bao phủ), lịch sử lượt phát.</li>
+      <li>🧪 Mô phỏng vận hành: chạy mới theo kịch bản trễ S0–S3, phát lại từng tuần, so sánh kịch bản.</li>
+      <li>🛠 Quản trị: 3 vai trò, ngưỡng cảnh báo, sao lưu, nhật ký thao tác.</li></ul></div>
+    <div class="card"><h3 style="margin-top:0">Mô hình và dữ liệu</h3><ul>
+      <li>Mô hình V1: ensemble <b>Negative Binomial GLM</b> (Fourier mùa + 5 lag) và <b>Random Forest</b> (có khí tượng POWER); dự phòng NB khi thiếu khí tượng. Khoảng dự báo: phân vị NB ∪ conformal.</li>
+      <li>Tuần ISO, địa giới phường mới sau sáp nhập (OSM 8392665), khí tượng NASA POWER theo trọng tâm phường.</li>
+      <li>Dữ liệu ca bệnh ẩn danh, lưu máy chủ nội bộ; chỉ tọa độ + khoảng ngày gửi tới API khí tượng.</li>
+      <li>Kiểm thử tự động 33/33; kiểm toán rò rỉ, ổn định, hội tụ.</li></ul></div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Chạy bản đầy đủ</h3>
+    <p>Mã nguồn (không kèm dữ liệu thật): <a id="repo-link" href="../">kho git của dự án</a>. Windows: <code>install_windows.bat</code> → <code>run_app.bat</code> → <code>http://localhost:8601</code>. Trang này được sinh từ CSDL demo bằng <code>python tools/export_static_demo.py</code>.</p>
+    <p id="meta"></p></div>
+</section>
+</main>
+<footer>Phần mềm thử nghiệm – không thay thế quyết định chuyên môn · Trang demo tĩnh, dữ liệu giả lập</footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+const D=window.DEMO; if(!D){document.body.insertAdjacentHTML('afterbegin','<div class="banner">Không tải được data.js</div>');return;}
+const THR=D.threshold, C1='#1f6f8b';
+const fmtD=s=>{const [y,m,d]=s.split('-');return `${d}/${m}/${y}`};
+const r1=x=>x==null?'–':(Math.round(x*10)/10).toLocaleString('vi-VN');
+const r2=x=>x==null?'–':(Math.round(x*100)/100).toLocaleString('vi-VN');
+const LV={binh_thuong:['Bình thường','🟢','b-ok'],theo_doi:['Theo dõi','🟡','b-warn'],canh_bao:['Cảnh báo','🟠','b-danger'],muc_cao:['Mức cao','🔴','b-danger']};
+const ORDER=['binh_thuong','theo_doi','canh_bao','muc_cao'];
+const LAYOUT={template:'plotly_white',margin:{l:50,r:20,t:30,b:50},legend:{orientation:'h',y:1.02,yanchor:'bottom',x:0},hovermode:'x unified',yaxis:{title:'Số ca / tuần',rangemode:'tozero'},xaxis:{title:'Tuần (thứ Hai)'},font:{family:'Segoe UI, Roboto, Arial'}};
+const CFG={responsive:true,displaylogo:false,locale:'vi',modeBarButtonsToRemove:['lasso2d','select2d']};
+document.getElementById('hdr-sub').textContent=`${D.area} · Trang demo tĩnh · phiên bản ${D.app_version} · mô hình ${D.model_version}`;
+document.getElementById('meta').textContent=`Xuất ngày ${fmtD(D.generated)} · ngưỡng theo dõi ${r1(THR)} ca/tuần (${D.threshold_source}).`;
+
+// ---------- điều hướng tab
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));
+  document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('active',s.id===b.dataset.tab));
+  window.dispatchEvent(new Event('resize')); history.replaceState(null,'','#'+b.dataset.tab);
+}));
+if(location.hash){const b=document.querySelector(`nav button[data-tab="${location.hash.slice(1)}"]`); if(b) b.click();}
+
+// ---------- chung
+function kpi(el,items){el.innerHTML=items.map(([t,v,s])=>`<div class="kpi"><div class="t">${t}</div><div class="v">${v}</div><div class="s">${s||''}</div></div>`).join('');}
+function alertsHtml(al){ if(!al.length) return '<p class="warnlist">Không có tín hiệu nào vượt ngưỡng.</p>';
+  return al.map(a=>{const l=LV[a.level]||LV.binh_thuong;return `<p><span class="badge ${l[2]}">${l[1]} ${l[0]}</span> ${a.message}</p>`}).join('');}
+function overall(al){return al.reduce((m,a)=>ORDER.indexOf(a.level)>ORDER.indexOf(m)?a.level:m,'binh_thuong');}
+function fanTraces(fc){const x=fc.map(f=>f.tw), xr=[...x,...x.slice().reverse()];
+  return [{x:xr,y:[...fc.map(f=>f.hi95),...fc.map(f=>f.lo95).reverse()],fill:'toself',fillcolor:'rgba(31,111,139,.12)',line:{width:0},mode:'lines',name:'Khoảng dự báo 95%',hoverinfo:'skip'},
+          {x:xr,y:[...fc.map(f=>f.hi80),...fc.map(f=>f.lo80).reverse()],fill:'toself',fillcolor:'rgba(31,111,139,.30)',line:{width:0},mode:'lines',name:'Khoảng dự báo 80%',hoverinfo:'skip'}];}
+function shapes(t,fc){const tEnd=fc[fc.length-1].tw; return {shapes:[{type:'line',x0:t,x1:t,y0:0,y1:1,yref:'paper',line:{color:'#555',dash:'dash'}}],
+  annotations:[{x:t,y:1,yref:'paper',text:`Mốc phát (tuần chốt ${fmtD(t)})`,showarrow:false,xanchor:'right',yanchor:'bottom',font:{size:11,color:'#555'}},
+               {x:tEnd,y:THR,text:`Ngưỡng ${r1(THR)} ca/tuần`,showarrow:false,xanchor:'right',yanchor:'bottom',font:{size:11,color:'#c62828'}}],
+  _thr:{type:'line',x0:0,x1:1,xref:'paper',y0:THR,y1:THR,line:{color:'#c62828',dash:'dot'}}};}
+function fcTable(tbl,fc,withTrue){const h=['h','Tuần đích','Dự báo','KDB80 dưới','KDB80 trên','KDB95 trên','Naive'].concat(withTrue?['Thực tế','Sai số','Trong KDB80']:[]);
+  tbl.innerHTML='<tr>'+h.map(x=>`<th>${x}</th>`).join('')+'</tr>'+fc.map(f=>{const inn=f.y_true!=null&&f.lo80<=f.y_true&&f.y_true<=f.hi80;
+    return `<tr><td>+${f.h}</td><td>${fmtD(f.tw)}</td><td><b>${r1(f.point)}</b></td><td>${r1(f.lo80)}</td><td>${r1(f.hi80)}</td><td>${r1(f.hi95)}</td><td>${r1(f.naive)}</td>`+
+      (withTrue?`<td>${f.y_true==null?'–':f.y_true}</td><td>${f.y_true==null?'–':r1(Math.abs(f.point-f.y_true))}</td><td>${f.y_true==null?'–':(inn?'<span class="ok">✔</span>':'<span class="bad">✘</span>')}</td>`:'')+'</tr>'}).join('');}
+function metricsTable(tbl,m){tbl.innerHTML='<tr><th>Tuần (h)</th><th>Số dự báo</th><th>MAE</th><th>RMSE</th><th>Bias</th><th>MAE Naive</th><th>vs Naive (%)</th><th>Bao phủ 80%</th><th>Bao phủ 95%</th></tr>'+
+  m.map(r=>`<tr><td>+${r.h}</td><td>${r.n}</td><td><b>${r2(r.MAE)}</b></td><td>${r2(r.RMSE)}</td><td>${r2(r.bias)}</td><td>${r2(r.MAE_naive)}</td><td class="${r['cai_thien_vs_naive_%']<0?'ok':'bad'}">${r1(r['cai_thien_vs_naive_%'])}</td><td>${r2(r.bao_phu_80)}</td><td>${r2(r.bao_phu_95)}</td></tr>`).join('');}
+function metricsBar(el,m,title){Plotly.newPlot(el,[{type:'bar',x:m.map(r=>'+'+r.h),y:m.map(r=>r.MAE),name:'MAE mô hình',marker:{color:C1}},{type:'bar',x:m.map(r=>'+'+r.h),y:m.map(r=>r.MAE_naive),name:'MAE Naive',marker:{color:'#b0b8bd'}}],
+  {...LAYOUT,barmode:'group',height:300,margin:{l:50,r:10,t:30,b:40},xaxis:{title:'Thời hạn (tuần)'},yaxis:{title:'MAE (ca/tuần)'}},CFG);}
+
+// ---------- Tab 1
+(function(){const R=D.latest_run; if(!R){document.getElementById('tong-quan').innerHTML+='<p>Chưa có lượt phát.</p>';return;}
+  const known=R.known, last=known[known.length-1], last4=known.slice(-4).reduce((s,k)=>s+k[1],0), prev4=known.slice(-8,-4).reduce((s,k)=>s+k[1],0);
+  const lvl=overall(R.alerts), L=LV[lvl];
+  kpi(document.getElementById('kpi-main'),[['Tuần chốt gần nhất',fmtD(R.t),'phát ngày '+fmtD(R.issue_date)],['Số ca tuần chốt',last[1],'ca/tuần'],['Tổng 4 tuần',last4,`4 tuần trước: ${prev4}`],
+    ['Dự báo tuần +1 / +4',`${r1(R.forecasts[0].point)} / ${r1(R.forecasts[3].point)}`,'KDB80 +1: '+r1(R.forecasts[0].lo80)+'–'+r1(R.forecasts[0].hi80)],['Mức nguy cơ (thử nghiệm)',`<span class="badge ${L[2]}">${L[1]} ${L[0]}</span>`,R.mode==='ensemble_nb_rfF'?'ensemble NB + RF':'dự phòng NB']]);
+  const fc=R.forecasts, sh=shapes(R.t,fc);
+  Plotly.newPlot('chart-main',[...fanTraces(fc),{x:known.map(k=>k[0]),y:known.map(k=>k[1]),mode:'lines+markers',name:'Số ca thực tế (giả lập)',line:{color:'#1f2d35',width:2.2}},
+    {x:[R.t,...fc.map(f=>f.tw)],y:[last[1],...fc.map(f=>f.point)],mode:'lines+markers',name:'Dự báo trung tâm',line:{color:C1,width:2.2,dash:'dash'}}],
+    {...LAYOUT,height:430,shapes:[...sh.shapes,sh._thr],annotations:sh.annotations},CFG);
+  fcTable(document.getElementById('tbl-main'),fc,false);
+  document.getElementById('alerts-main').innerHTML=alertsHtml(R.alerts);
+  document.getElementById('warn-main').innerHTML=R.warnings.map(w=>`<li>${w}</li>`).join('');
+})();
+
+// ---------- Tab 2
+(function(){const S=D.simulations; const sel=document.getElementById('sel-sim'), rng=document.getElementById('rng-sim'); if(!S.length){document.getElementById('mo-phong').innerHTML+='<p>Chưa có mô phỏng.</p>';return;}
+  sel.innerHTML=S.map(s=>`<option value="${s.id}">#${s.id} · ${s.label} · ${fmtD(s.t0)} → ${fmtD(s.t1)} (${s.n_runs} lượt)</option>`).join('');
+  let sim=S[0], pos=0, timer=null;
+  function pick(id){sim=S.find(s=>s.id==id)||S[0]; pos=0; rng.max=sim.runs.length-1; rng.value=0; document.getElementById('sim-n').textContent=sim.runs.length;
+    metricsTable(document.getElementById('tbl-sim-metrics'),sim.metrics); metricsBar('chart-sim-metrics',sim.metrics,'MAE theo thời hạn – mô hình so với Naive'); draw();}
+  function draw(){const R=sim.runs[pos]; rng.value=pos; const fc=R.forecasts, known=R.known, last=known[known.length-1];
+    const got=fc.filter(f=>f.y_true!=null), mae=got.length?got.reduce((s,f)=>s+Math.abs(f.point-f.y_true),0)/got.length:null, maeN=got.length?got.reduce((s,f)=>s+Math.abs(f.naive-f.y_true),0)/got.length:null;
+    const inn=got.filter(f=>f.lo80<=f.y_true&&f.y_true<=f.hi80).length;
+    kpi(document.getElementById('kpi-sim'),[['Lượt phát',`${pos+1}/${sim.runs.length}`,'ngày phát '+fmtD(R.issue_date)],['Tuần chốt (t)',fmtD(R.t),R.mode==='ensemble_nb_rfF'?'ensemble NB + RF':'dự phòng NB'],
+      ['MAE 8 tuần (lượt này)',r1(mae),maeN==null?'':'Naive '+r1(maeN)],['Trong KDB 80 %',got.length?`${inn}/${got.length}`:'–','tín hiệu đã phát: '+R.alerts.length]]);
+    const minW=known[0][0], maxW=fc[fc.length-1].tw, act=D.weekly.filter(w=>w[2]===1&&w[0]>=minW&&w[0]<=maxW), sh=shapes(R.t,fc);
+    const tr=[...fanTraces(fc),{x:act.map(w=>w[0]),y:act.map(w=>w[1]),mode:'lines',name:'Thực tế (biết sau, đã hoàn thiện)',line:{color:'#9aa5ab',width:1.5,dash:'dot'}},
+      {x:known.map(k=>k[0]),y:known.map(k=>k[1]),mode:'lines+markers',name:'Số ca đã biết tại mốc phát',line:{color:'#1f2d35',width:2.2}},
+      {x:[R.t,...fc.map(f=>f.tw)],y:[last[1],...fc.map(f=>f.point)],mode:'lines+markers',name:'Dự báo trung tâm',line:{color:C1,width:2.2,dash:'dash'}}];
+    if(got.length) tr.push({x:got.map(f=>f.tw),y:got.map(f=>f.y_true),mode:'markers',name:'Thực tế tuần đích',marker:{symbol:'diamond',size:11,color:got.map(f=>(f.lo80<=f.y_true&&f.y_true<=f.hi80)?'#2e7d32':'#c62828')}});
+    Plotly.react('chart-sim',tr,{...LAYOUT,height:440,shapes:[...sh.shapes,sh._thr],annotations:sh.annotations,uirevision:sim.id},CFG);
+    fcTable(document.getElementById('tbl-sim'),fc,true); document.getElementById('alerts-sim').innerHTML=alertsHtml(R.alerts); document.getElementById('warn-sim').innerHTML=R.warnings.map(w=>`<li>${w}</li>`).join('');
+    document.getElementById('btn-prev').disabled=pos===0; document.getElementById('btn-next').disabled=pos>=sim.runs.length-1;}
+  function stop(){if(timer){clearInterval(timer);timer=null;document.getElementById('btn-play').textContent='▶ Tự chạy';}}
+  sel.addEventListener('change',()=>{stop();pick(sel.value)}); rng.addEventListener('input',()=>{stop();pos=+rng.value;draw()});
+  document.getElementById('btn-prev').addEventListener('click',()=>{stop();if(pos>0){pos--;draw()}}); document.getElementById('btn-next').addEventListener('click',()=>{stop();if(pos<sim.runs.length-1){pos++;draw()}});
+  document.getElementById('btn-play').addEventListener('click',()=>{if(timer){stop();return;} if(pos>=sim.runs.length-1) pos=0; draw(); document.getElementById('btn-play').textContent='⏸ Dừng';
+    timer=setInterval(()=>{if(pos>=sim.runs.length-1){stop();return;} pos++; draw();},1800);});
+  document.addEventListener('keydown',e=>{if(!document.getElementById('mo-phong').classList.contains('active')) return; if(e.key==='ArrowRight') document.getElementById('btn-next').click(); if(e.key==='ArrowLeft') document.getElementById('btn-prev').click();});
+  pick(S[0].id);
+})();
+
+// ---------- Tab 3
+(function(){const C=D.compare; const tbl=document.getElementById('tbl-cmp'); if(!C.length){tbl.innerHTML='<tr><td>Chưa có mô phỏng.</td></tr>';return;}
+  const hs=[1,2,4,8]; tbl.innerHTML='<tr><th>#</th><th>Kịch bản</th><th>Từ</th><th>Đến</th><th>Lượt</th>'+hs.map(h=>`<th>MAE h=${h}</th><th>vs Naive h=${h} (%)</th>`).join('')+'</tr>'+
+    C.map(r=>`<tr><td>${r['#']}</td><td>${D.scenarios[r['Kịch bản']]||r['Kịch bản']}</td><td>${fmtD(r['Từ'])}</td><td>${fmtD(r['Đến'])}</td><td>${r['Lượt']}</td>`+hs.map(h=>`<td><b>${r2(r['MAE h='+h])}</b></td><td class="${r['vs Naive h='+h+' (%)']<0?'ok':'bad'}">${r1(r['vs Naive h='+h+' (%)'])}</td>`).join('')+'</tr>').join('');
+  const pal=['#1f6f8b','#e07b39','#7b5ea7','#c62828'];
+  Plotly.newPlot('chart-cmp',D.simulations.map((s,i)=>({type:'bar',x:s.metrics.map(m=>'+'+m.h),y:s.metrics.map(m=>m.MAE),name:s.label,marker:{color:pal[i%4]}})).concat(D.simulations.length?[{type:'scatter',x:D.simulations[0].metrics.map(m=>'+'+m.h),y:D.simulations[0].metrics.map(m=>m.MAE_naive),name:'Naive (S0)',mode:'lines+markers',line:{color:'#555',dash:'dot'}}]:[]),
+    {...LAYOUT,barmode:'group',height:340,xaxis:{title:'Thời hạn (tuần)'},yaxis:{title:'MAE (ca/tuần)'}},CFG);
+})();
+
+// ---------- Tab 4
+(function(){const R=D.research; const NAMES={naive:'Naive (tuần gần nhất)',negbin:'Negative Binomial GLM',rf_F_p3:'Random Forest F (có khí tượng)',ens_nb_rfF:'V1: ensemble NB + RF'};
+  const sel=document.getElementById('sel-win');
+  function draw(){const w=sel.value, rows=R.filter(r=>r.window===w), models=['naive','negbin','rf_F_p3','ens_nb_rfF'].filter(m=>rows.some(r=>r.model===m)), hs=[...new Set(rows.map(r=>r.h))].sort((a,b)=>a-b);
+    const get=(m,h,k)=>{const r=rows.find(x=>x.model===m&&x.h===h);return r?r[k]:null};
+    document.getElementById('tbl-res').innerHTML='<tr><th>Mô hình</th>'+hs.map(h=>`<th>h=${h}</th>`).join('')+'</tr>'+models.map(m=>`<tr><td>${NAMES[m]}</td>`+hs.map(h=>`<td${m==='ens_nb_rfF'?' style="font-weight:700"':''}>${r2(get(m,h,'MAE'))}</td>`).join('')+'</tr>').join('');
+    document.getElementById('tbl-res-ens').innerHTML='<tr><th>h</th><th>Số mốc</th><th>MAE V1</th><th>MAE Naive</th><th>Giảm MAE (%)</th><th>KTC 90 % (%)</th><th>Bao phủ 80 %</th><th>Bao phủ 95 %</th></tr>'+
+      hs.map(h=>{const e=rows.find(x=>x.model==='ens_nb_rfF'&&x.h===h), n=rows.find(x=>x.model==='naive'&&x.h===h); if(!e) return ''; return `<tr><td>+${h}</td><td>${e.n}</td><td><b>${r2(e.MAE)}</b></td><td>${n?r2(n.MAE):'–'}</td><td class="${e['impr_vs_naive_%']<0?'ok':'bad'}">${r1(e['impr_vs_naive_%'])}</td><td>[${r1(e.ci90_lo)}; ${r1(e.ci90_hi)}]</td><td>${r2(e.cov80)}</td><td>${r2(e.cov95)}</td></tr>`}).join('');
+    const pal={naive:'#9aa5ab',negbin:'#7b5ea7',rf_F_p3:'#e07b39',ens_nb_rfF:'#1f6f8b'};
+    Plotly.newPlot('chart-res',models.map(m=>({x:hs.map(h=>'+'+h),y:hs.map(h=>get(m,h,'MAE')),mode:'lines+markers',name:NAMES[m],line:{color:pal[m],width:m==='ens_nb_rfF'?3:2}})),
+      {...LAYOUT,height:360,xaxis:{title:'Thời hạn (tuần)'},yaxis:{title:'MAE (ca/tuần)',rangemode:'tozero'}},CFG);}
+  if(!R.length){document.getElementById('tbl-res').innerHTML='<tr><td>Không có bảng backtest.</td></tr>';return;} sel.addEventListener('change',draw); draw();
+})();
+})();
+</script>
+</body>
+</html>
